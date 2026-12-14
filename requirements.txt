@@ -1,0 +1,5 @@
+python-telegram-bot
+Pillow
+edge-tts
+gTTS
+requests
